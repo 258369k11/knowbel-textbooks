@@ -22,6 +22,16 @@ Knowbel 对中文翻译中享有权利的部分采用 [CC BY 4.0](https://creati
 
 Knowbel licenses its contributions to the Chinese translation under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Knowbel and the source, link to the license and indicate changes.
 
+## 主动式微积分 · Active Calculus, 2nd edition
+
+© 2012–2025 Matthew Boelkins. Contributing authors: David Austin, Christina Safranski and Steven Schlicker. Production editor: Mitchel T. Keller.
+
+[原著 / Source](https://activecalculus.org/acs2e/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+英文原版日期为 2025 年 8 月 1 日。Knowbel 提供的非官方中文译本重新排版并调整了图注。两版均按署名–相同方式共享 4.0 国际许可发布。转载和改编请保留署名、来源、许可链接并说明改动，改编作品沿用同一许可。原作者未为译本背书。
+
+The English PDF is the original dated August 1, 2025. Knowbel provides an unofficial Chinese translation with revised typesetting and figure labels. Both editions use CC BY-SA 4.0. Credit the authors, link to the source and license, indicate changes, and share adaptations under the same license. No endorsement is implied.
+
 ## 外部链接 · External links
 
 外链教材由原网站提供，适用其各自的使用条件。External books remain subject to their publishers’ terms.

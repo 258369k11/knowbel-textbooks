@@ -25,7 +25,16 @@ The Chinese translation is unofficial. Use section headings to compare editions,
 
 ## 高等数学 · Mathematics
 
-[Active Calculus Single Variable, 2nd edition](https://activecalculus.org/acs2e/) · 作者网站在线阅读 / Read on the authors’ website
+### 主动式微积分 · Active Calculus, 2nd edition
+
+Matthew Boelkins · David Austin · Christina Safranski · Steven Schlicker · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+| 版本 · Edition | 离线 · Offline | 页数 · Pages | 大小 · Size |
+| --- | --- | --- | --- |
+| 中文 · 非官方翻译重排版 | [下载中文 PDF](https://github.com/258369k11/knowbel-textbooks/releases/download/active-calculus-v1.0.0/active-calculus-v1.0.0-zh.pdf) | 527 | 24.6 MiB |
+| English · Original | [Download English PDF](https://github.com/258369k11/knowbel-textbooks/releases/download/active-calculus-v1.0.0/active-calculus-v1.0.0-en.pdf) | 593 | 6.5 MiB |
+
+[版本与校验值 / Release and checksums](https://github.com/258369k11/knowbel-textbooks/releases/tag/active-calculus-v1.0.0) · [Active Calculus Single Variable, 2nd edition](https://activecalculus.org/acs2e/) · 作者网站在线阅读 / Read on the authors’ website
 
 ## 参与校对 · Contribute
 
