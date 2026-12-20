@@ -1,0 +1,23 @@
+name: 教材勘误 · Report an error
+description: 指出教材或翻译中的错误，或报告失效链接。Report errors or broken links.
+title: "[Errata] "
+body:
+  - type: input
+    id: edition
+    attributes:
+      label: 书名、版本与语言 · Title, edition and language
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 章节、PDF 页序或失效链接 · Section, PDF page or broken link
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 问题、建议和依据 · Problem, proposed correction and source
+      description: 请勿填写个人信息。Do not include personal data.
+    validations:
+      required: true
